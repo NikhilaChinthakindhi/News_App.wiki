@@ -1,22 +1,22 @@
-Part 1- News App
-Description: It’s an app to show news using BBC API. It contains 2 pages:
-Index page: displays registration/login forms.
-News page: displays news based on user inputs. User has options to choose topics, sources, or both. If none are selected, then top headlines are shown.
+**News App**
+
+**Description:** It’s an app to show news using BBC API. It contains 2 pages:
+
+**Index page:** displays registration/login forms.
+
+**News page:** displays news based on user inputs. User has options to choose topics, sources, or both. If none are selected, then top headlines are shown.
 
 Detailed explanation with screenshots:
-	Index page: 
+
+**Index page: **
+
 Screenshots of this page are shown below:
+
 Login page:
  
 
-
-
-
-
-
 Registration page:
  
-
 
 After successful registration:
  
@@ -37,23 +37,15 @@ Upon register button click, data filled by user is saved in local storage. Code 
 Upon Login button click, data filled by user is validated with data in local storage and then is redirected to news page if credentials are correct or alert is shown if incorrect. Code is shown below:
  
 
-	News page: 
+**News page: **
+
 Screenshots of this page are shown below:
+
 Initial page once redirected:
  
 
 Results upon clicking on view news are below. This displays top headlines:
  
-
-
- 
-
-
-
-
-
-
-
 Results upon selecting topic and source:
  
 
