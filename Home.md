@@ -13,20 +13,36 @@ Detailed explanation with screenshots:
 Screenshots of this page are shown below:
 
 Login page:
- 
+
+ ![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_1.PNG)
+
 
 Registration page:
- 
+
+ ![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_2.PNG)
+
 
 After successful registration:
+
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_3.PNG)
+
  
 Login Page:
+
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_4.PNG)
  
 
 Upon logging in with invalid credentials:
+
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_4_1.PNG)
+
+
  
 Index logic is explained below:
+
 HTML code for the page:
+
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_1.PNG)
  
 
 Upon register button click, data filled by user is saved in local storage. Code is shown below:
@@ -42,23 +58,37 @@ Upon Login button click, data filled by user is validated with data in local sto
 Screenshots of this page are shown below:
 
 Initial page once redirected:
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_5.PNG)
  
 
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_6.PNG)
+
+
 Results upon clicking on view news are below. This displays top headlines:
+
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_7.PNG)
  
+
 Results upon selecting topic and source:
+
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_8.PNG)
  
+
 
 Results upon selecting only source:
  
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_9.PNG)
 
 
 Results upon selecting only topic:
+
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_10.PNG)
  
+
 
 Logging out: Following alert is shown and then redirected to login page
  
-
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_11.PNG)
 
 
 
