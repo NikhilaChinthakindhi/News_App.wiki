@@ -61,10 +61,10 @@ Initial page once redirected:
 ![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_5.PNG)
  
 
-![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_6.PNG)
-
 
 Results upon clicking on view news are below. This displays top headlines:
+
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_6.PNG)
 
 ![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_7.PNG)
  
