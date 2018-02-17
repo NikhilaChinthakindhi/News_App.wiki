@@ -42,16 +42,20 @@ Index logic is explained below:
 
 HTML code for the page:
 
-![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_1.PNG)
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_12.PNG)
  
 
 Upon register button click, data filled by user is saved in local storage. Code is shown below:
  
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_13.PNG)
 
 
 
 Upon Login button click, data filled by user is validated with data in local storage and then is redirected to news page if credentials are correct or alert is shown if incorrect. Code is shown below:
  
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_14.PNG)
+
+
 
 **News page: **
 
@@ -95,19 +99,24 @@ Logging out: Following alert is shown and then redirected to login page
 
 HTML code:
  
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_15.PNG)
 
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_16.PNG)
  
 
 
 URL is provided depending on user’s input:
  
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_17.PNG)
+
 
 Then output is displayed using bootstrap 4 cards dynamically:
  
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_18.PNG)
 
 
 Log out redirects to index page:
  
-
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_19.PNG)
 
  
