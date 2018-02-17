@@ -42,7 +42,7 @@ Index logic is explained below:
 
 HTML code for the page:
 
-![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_12.PNG)
+![](https://github.com/NikhilaChinthakindhi/News_App/blob/master/images/1_12.png)
  
 
 Upon register button click, data filled by user is saved in local storage. Code is shown below:
